@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://i.imgur.com/SkMWkGB.gif" width="500">
+  <img src="https://i.imgur.com/bargW2X.gif" width="500">
 </p>
 
 <h1 align="center">Hi, I’m Daniel :dog: </h1>
